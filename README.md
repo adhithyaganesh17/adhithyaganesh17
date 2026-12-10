@@ -2,7 +2,7 @@
 <p align="center">CSE (AI & ML) student at SRM IST · deep learning, healthcare AI, explainable AI, business analytics</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/adhithya-ganesh-5a20b0253/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/adhithyaganesh/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:adithyaganesh17@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=adhithyaganesh17&label=Profile%20views&color=8b5cf6&style=for-the-badge" alt="Profile views" />
 </p>
