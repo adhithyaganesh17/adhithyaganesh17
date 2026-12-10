@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="190" viewBox="0 0 560 190" role="img" aria-labelledby="t d">
+<title id="t">MEDORA — Cloud and DevOps project</title><desc id="d">Featured project card for a cloud deployment and DevOps academic project.</desc>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17102D"/><stop offset="1" stop-color="#38205E"/></linearGradient></defs>
+<rect width="560" height="190" rx="18" fill="url(#b)" stroke="#8B5CF6" stroke-opacity=".65"/>
+<circle cx="474" cy="94" r="55" fill="#8B5CF6" opacity=".13"/><path d="M435 105h76a18 18 0 0 0 0-36 27 27 0 0 0-51-6 22 22 0 0 0-25 22 20 20 0 0 0 0 20Z" fill="none" stroke="#DDD6FE" stroke-width="3"/><path d="M474 87v37m-13-13 13 13 13-13" fill="none" stroke="#C4B5FD" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="30" y="48" fill="#C4B5FD" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">FEATURED PROJECT 02</text>
+<text x="30" y="91" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="29" font-weight="700">MEDORA</text>
+<text x="30" y="119" fill="#E9D5FF" font-family="Arial,sans-serif" font-size="15">Cloud &amp; DevOps Deployment</text>
+<text x="30" y="151" fill="#C4B5FD" font-family="Arial,sans-serif" font-size="12">Docker · Kubernetes · Jenkins · AWS</text>
+</svg>
