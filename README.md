@@ -1,5 +1,5 @@
 <h2 align="center">Hi, I'm Adhithya Ganesh 👋</h2>
-<p align="center">CSE (AI & ML) student at SRM IST · deep learning, healthcare AI, explainable AI</p>
+<p align="center">CSE (AI & ML) student at SRM IST · deep learning, healthcare AI, explainable AI, business analytics</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/adhithya-ganesh-5a20b0253/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -13,9 +13,12 @@
 
 I'm a third-year CSE (AI & ML) student at SRM Institute of Science and Technology, Kattankulathur. Most of what I build is deep learning applied to health data, and lately I've been getting into explainable AI. I also like the deployment side: getting models small enough to run offline, containerising things, and setting up CI/CD.
 
+Outside pure ML, I'm interested in business analytics: using data to answer practical questions about what's happening in a business and what to do next. I've worked with SQL and SAP Analytics Cloud, and I'd like to bring explainable models into that kind of decision-making.
+
 - 🔭 Working on an explainable AI project that predicts AQI across Indian cities using weather data
-- 🌱 Learning more about XAI (SHAP) and edge deployment
-- 🏅 SAP Certified Back-End Developer (ABAP Cloud)
+- 🌱 Learning more about XAI (SHAP), edge deployment and business analytics
+- 📊 Interested in data analytics, dashboards and data-driven decision-making
+- 🏅 SAP Certified Back-End Developer (ABAP Cloud), plus SAP Analytics Cloud courses
 - 📫 Reach me at adithyaganesh17@gmail.com
 
 ### Projects
@@ -33,6 +36,8 @@ I'm a third-year CSE (AI & ML) student at SRM Institute of Science and Technolog
 <p>
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,react,nodejs,fastapi,mysql,docker,kubernetes,aws,git&perline=12" alt="Python, PyTorch, TensorFlow, scikit-learn, React, Node.js, FastAPI, MySQL, Docker, Kubernetes, AWS, Git" />
 </p>
+
+**Analytics:** SQL · pandas · data visualisation · SAP Analytics Cloud
 
 ### GitHub stats
 
