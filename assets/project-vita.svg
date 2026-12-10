@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="190" viewBox="0 0 560 190" role="img" aria-labelledby="t d">
+<title id="t">VITA — AI Health Companion</title><desc id="d">Featured project card for a BERT-based symptom analysis NLP project.</desc>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17102D"/><stop offset="1" stop-color="#38205E"/></linearGradient></defs>
+<rect width="560" height="190" rx="18" fill="url(#b)" stroke="#8B5CF6" stroke-opacity=".65"/>
+<circle cx="474" cy="94" r="55" fill="#8B5CF6" opacity=".13"/><path d="M474 48v92M428 94h92" stroke="#C4B5FD" stroke-width="2" opacity=".65"/><path d="M451 94h46M474 71v46" stroke="#DDD6FE" stroke-width="5" stroke-linecap="round"/>
+<text x="30" y="48" fill="#C4B5FD" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">FEATURED PROJECT 01</text>
+<text x="30" y="91" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="29" font-weight="700">VITA</text>
+<text x="30" y="119" fill="#E9D5FF" font-family="Arial,sans-serif" font-size="15">AI Health Companion</text>
+<text x="30" y="151" fill="#C4B5FD" font-family="Arial,sans-serif" font-size="12">BERT · NLP · Symptom Classification</text>
+</svg>
