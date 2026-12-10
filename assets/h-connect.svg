@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="46" viewBox="0 0 1200 46">
+<defs><linearGradient id="l" x1="0" x2="1"><stop stop-color="#8B5CF6"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient></defs>
+<text x="0" y="30" font-family="'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="20" font-weight="700" fill="#C4B5FD"><tspan fill="#22D3EE">❯ </tspan>connect</text>
+<rect x="129" y="22" width="1200" height="2" fill="url(#l)"/>
+</svg>
