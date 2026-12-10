@@ -71,8 +71,8 @@ The following reflect tools and technologies used or explored in my academic and
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=adhithyaganesh17&show_icons=true&hide_border=true&bg_color=0D0B18&title_color=C4B5FD&icon_color=A78BFA&text_color=E9D5FF" height="165" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adhithyaganesh17&layout=compact&hide_border=true&bg_color=0D0B18&title_color=C4B5FD&text_color=E9D5FF" height="165" alt="Most used languages" />
+<img src="https://github-stats-extended.vercel.app/api?username=adhithyaganesh17&show_icons=true&hide_border=true&bg_color=0D0B18&title_color=C4B5FD&icon_color=A78BFA&text_color=E9D5FF" height="165" alt="GitHub statistics" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=adhithyaganesh17&layout=compact&hide_border=true&bg_color=0D0B18&title_color=C4B5FD&text_color=E9D5FF" height="165" alt="Most used languages" />
 
 </div>
 
