@@ -85,7 +85,7 @@ The following reflect tools and technologies used or explored in my academic and
 ## Connect
 
 - GitHub: [@adhithyaganesh17](https://github.com/adhithyaganesh17)
-- LinkedIn: *Add your LinkedIn profile URL here*
+- LinkedIn:[Adhithya Ganesh](https://www.linkedin.com/in/adhithya-ganesh-5a20b0253/)
 - Portfolio: *Coming soon*
 
 <div align="center">
